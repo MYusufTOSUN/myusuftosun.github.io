@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammed Yusuf TOSUN</title>
-<meta name="description" content="Bilgisayar mühendisliği öğrencisi. Sergi teknolojisi ve yapay zekâ üzerine çalışıyorum. Konya.">
+<meta name="description" content="Bilgisayar mühendisliği öğrencisi. Yapay zekâ ve yazılım geliştirme üzerine çalışıyorum. Konya.">
 <meta name="author" content="Muhammed Yusuf TOSUN">
 <meta name="color-scheme" content="light dark">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muhammed Yusuf TOSUN">
-<meta property="og:description" content="Sergi teknolojisi ve yapay zekâ üzerine çalışıyorum.">
+<meta property="og:description" content="Yapay zekâ ve yazılım geliştirme üzerine çalışıyorum.">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:locale:alternate" content="en_US">
 
@@ -50,24 +50,28 @@
 
     <div class="giris">
       <div class="tr" lang="tr">
-        <p>Bilgisayar mühendisliği okuyorum. Sergi teknolojisi ve yapay zekâ üzerine
-        çalışıyorum.</p>
-        <p>Bir müze sergisi için Pepper's Ghost hologram kabini ve dokunmatik
-        kiosk yaptım, yanına üç dilli bir sergi sitesi kurdum. Bunların dışında
-        TEKNOFEST için bir İHA takip ve kontrol sistemi, karpuzun olgunluğunu
-        kesmeden ölçen bir mobil uygulama, ötegezegen geçişi ayırt eden bir
-        sınıflandırıcı, bir Turing makinesi simülatörü ve Oracle üzerinde
+        <p>Bilgisayar mühendisliği okuyorum. Yapay zekâ ve yazılım geliştirme
+        üzerine çalışıyorum; yapay zekâyı laboratuvarda bırakmayıp gerçek
+        kullanıcıya ulaşan işler yapmayı seviyorum.</p>
+        <p>Son işlerim: Türkçe matematik sorularında büyük dil modellerini
+        karşılaştıran bir değerlendirme sistemi ve depoda çekilen ürün
+        fotoğraflarını kendiliğinden stüdyo görünümüne getiren bir katalog
+        sitesi. Bunların yanında bir müze için hologram sergisi ve üç dilli
+        sergi sitesi, TEKNOFEST için bir İHA takip sistemi, karpuzun
+        olgunluğunu kesmeden ölçen bir mobil uygulama ve Oracle üzerinde
         çalışan bir stok yönetim sistemi yazdım.</p>
       </div>
       <div class="en" lang="en">
-        <p>I study computer engineering, and I work on exhibition technology and
-        machine learning.</p>
-        <p>I built a Pepper's Ghost hologram cabinet and a touch kiosk for a
-        museum exhibition, with a trilingual exhibition site alongside it.
-        Besides those, I have written a UAV tracking and control system for
-        TEKNOFEST, a mobile app that estimates watermelon ripeness without
-        cutting it, a classifier that identifies exoplanet transits, a Turing
-        machine simulator, and an inventory system running on Oracle.</p>
+        <p>I study computer engineering and work on AI and software
+        development; I like building AI that leaves the lab and reaches real
+        users.</p>
+        <p>Most recently: an evaluation system that compares large language
+        models on Turkish math problems, and a catalog site that turns
+        warehouse product photos into studio-quality images automatically.
+        Besides those, I have built a hologram exhibition and a trilingual
+        exhibition site for a museum, a UAV tracking system for TEKNOFEST, a
+        mobile app that estimates watermelon ripeness without cutting it, and
+        an inventory system running on Oracle.</p>
       </div>
     </div>
   </section>
@@ -76,17 +80,114 @@
   <section class="bolum kabuk" id="isler">
     <div class="bolum-bas">
       <h2><span class="tr" lang="tr">Seçilmiş işler</span><span class="en" lang="en">Selected work</span></h2>
-      <span class="sayi">07</span>
+      <span class="sayi">08</span>
     </div>
 
     <!-- 1 -->
     <article class="is">
       <div class="is-yan">
         <span class="yil">2026</span>
+        <span class="baglam"><span class="tr" lang="tr">bitirme projesi</span><span class="en" lang="en">graduation project</span></span>
+      </div>
+      <div>
+        <h3><span class="tr" lang="tr">LLMath — Türkçe Matematikte Dil Modeli Karşılaştırması</span><span class="en" lang="en">LLMath — Benchmarking Language Models on Turkish Math</span></h3>
+
+        <p class="ozet tr" lang="tr">Türkçe matematik sorularını farklı büyük dil
+        modellerine çözdürüp cevapları otomatik ve katmanlı olarak doğrulayan,
+        modelleri doğruluk ve hata türlerine göre karşılaştıran bir sistem.
+        TÜBİTAK 2209-A'ya başvuruldu.</p>
+        <p class="ozet en" lang="en">A system that has different large language
+        models solve Turkish math problems, verifies their answers automatically
+        through layered checks, and compares the models by accuracy and error
+        type. Submitted to TÜBİTAK 2209-A.</p>
+
+        <p class="ozet ikincil tr" lang="tr">Akış: soru → model çözümü (adım adım
+        ya da kod yazarak) → cevap çıkarımı → Türkçe sayı yazımına göre
+        normalleştirme → doğrulama → veritabanı → pano. Türkçe–İngilizce eşli
+        bir veri seti hazırladım; hazır makine çevirilerini tek tek aslıyla
+        karşılaştırıp düzelttim.</p>
+        <p class="ozet ikincil en" lang="en">Pipeline: problem → model solution
+        (step by step or by writing code) → answer extraction → normalisation
+        for Turkish number formats → verification → database → dashboard. I
+        built a parallel Turkish–English dataset and checked the existing
+        machine translations against the originals one by one.</p>
+
+        <p class="ozet ikincil tr" lang="tr">Soruyu önce küçük bir modele,
+        gerektiğinde güçlü modele soran kademeli bir yapı kurdum: doğruluk
+        neredeyse aynı kalırken güçlü model kullanımı dörtte bire indi. Küçük
+        modellerin Türkçede İngilizceye göre belirgin biçimde geride kaldığını
+        istatistiksel testlerle gösterdim.</p>
+        <p class="ozet ikincil en" lang="en">I designed a cascade that asks a
+        small model first and escalates to a strong model only when needed:
+        accuracy stayed nearly the same while strong-model usage dropped to a
+        quarter. Statistical tests showed that small models perform clearly
+        worse in Turkish than in English.</p>
+
+        <ul class="yigin" lang="en">
+          <li>Python</li><li>LiteLLM</li><li>Ollama</li><li>SymPy</li><li>FastAPI</li><li>Streamlit</li><li>SQLAlchemy</li>
+        </ul>
+        <p class="baglantilar">
+          <a href="https://github.com/MYusufTOSUN/llmath" lang="en" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="is">
+      <div class="is-yan">
+        <span class="yil">2026</span>
+        <span class="baglam"><span class="tr" lang="tr">serbest iş</span><span class="en" lang="en">freelance</span></span>
+      </div>
+      <div>
+        <h3><span class="tr" lang="tr">Oto Ayna Katalog Sitesi ve Otomatik Fotoğraf İşleme</span><span class="en" lang="en">Auto Mirror Catalog with Automated Photo Processing</span></h3>
+
+        <p class="ozet tr" lang="tr">Oto ayna parçası satan bir işletme için
+        katalog sitesi ve yönetim paneli. Depoda telefonla çekilen ürün
+        fotoğrafları elle rötuş yapılmadan stüdyo görünümüne geliyor.</p>
+        <p class="ozet en" lang="en">A catalog site and admin panel for a
+        business selling automotive mirror parts. Product photos taken on a
+        phone in the warehouse come out studio-quality with no manual
+        retouching.</p>
+
+        <p class="ozet ikincil tr" lang="tr">Görüntü işleme hattı tek akışta
+        arka planı siliyor, yansımalı camın yerine temiz bir cam yüzeyi
+        çiziyor, camın önünden geçen kabloyu siliyor, yönü düzeltiyor ve kapak
+        fotoğrafını seçiyor. Birden çok yapay zekâ modeli klasik görüntü işleme
+        yöntemleriyle birlikte, ekran kartı olmayan bir sunucuda çalışıyor.
+        Camdaki işaretleri bulan algılayıcıyı elle etiketlediğim verilerle
+        yeniden tasarladım.</p>
+        <p class="ozet ikincil en" lang="en">In a single flow, the pipeline
+        removes the background, replaces the reflective glass with a clean
+        rendered surface, erases cables crossing the glass, fixes orientation
+        and picks the cover photo. Several AI models work together with
+        classical image processing on a CPU-only server. I redesigned the
+        detector for markings on the glass using data I labeled by hand.</p>
+
+        <p class="ozet ikincil tr" lang="tr">İşletmenin yazılımcıya olan
+        bağımlılığını bu yapay zekâ çözümüyle azalttım: yönetici fotoğrafı
+        panele yüklüyor, sonucu önizleyip onaylıyor, elle düzeltiyor ya da geri
+        alıyor; işler arka planda kuyrukla işleniyor. Panel iki adımlı giriş ve
+        işlem günlüğüyle korunuyor.</p>
+        <p class="ozet ikincil en" lang="en">This AI solution reduced the
+        business's dependence on a developer: the owner uploads a photo,
+        previews the result, then approves, corrects or reverts it; jobs run in
+        the background through a queue. The panel is secured with two-factor
+        login and an audit log.</p>
+
+        <ul class="yigin" lang="en">
+          <li>Next.js</li><li>TypeScript</li><li>SQLite</li><li>Python</li><li>ONNX Runtime</li><li>SAM</li><li>Docker</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="is">
+      <div class="is-yan">
+        <span class="yil">2026</span>
         <span class="baglam"><span class="tr" lang="tr">Konya Bilim Merkezi</span><span class="en" lang="en">Konya Science Center</span></span>
       </div>
       <div>
-        <h3><span class="tr" lang="tr">Nizamiye Medresesi — Hologram Sergisi</span><span class="en" lang="en">Nizamiye Madrasa — Hologram Exhibition</span></h3>
+        <h3><span class="tr" lang="tr">Nizamiye Medresesi — Hologram Sergisi ve Dijital Sergi</span><span class="en" lang="en">Nizamiye Madrasa — Hologram Exhibition and Digital Exhibition</span></h3>
 
         <p class="ozet tr" lang="tr">Ziyaretçi dokunmatik bir kiosktan sorusunu
         seçiyor; cevabı, Pepper's Ghost kabininde havada asılı duran tarihî
@@ -97,82 +198,45 @@
         inside a Pepper's Ghost cabinet. Three characters, sixty-nine clips.
         It ran for four days at BilimFest Konya.</p>
 
-        <p class="ozet ikincil tr" lang="tr">İki ekran ayrı tarayıcı penceresi ve
-        aralarında bir yayın kanalı var. Klipler senaryo metninden başlayan bir
-        hatta üretiliyor: seslendirme, avatar videosu, ara kare üretimi, 4K
+        <p class="ozet ikincil tr" lang="tr">Klipler senaryo metninden başlayan
+        bir hatta üretiliyor: seslendirme, avatar videosu, ara kare üretimi, 4K
         bileşim. Para harcayan her betik varsayılan olarak kuru çalışıyor ve
         tamamlanmış bir işe ikinci istek göndermiyor. Ziyaretçinin serbest soru
-        sorduğu canlı bir kip de yazdım; çalışıyor ama festivalde bilerek
-        kullanılmadı — kalabalıkta gecikme ve halüsinasyon riski kabul
-        edilebilir değildi.</p>
-        <p class="ozet ikincil en" lang="en">The two screens are separate browser
-        windows talking over a broadcast channel. Clips come out of a pipeline
-        that starts from the script text: narration, avatar video, frame
+        sorduğu canlı bir kip de yazdım; festivalde kalabalıktaki gecikme ve
+        yanlış cevap riski yüzünden bilerek kapalı tuttum.</p>
+        <p class="ozet ikincil en" lang="en">Clips come out of a pipeline that
+        starts from the script text: narration, avatar video, frame
         interpolation, 4K composite. Every script that spends money runs dry by
         default and never sends a second request for finished work. I also built
-        a live mode where visitors ask free-form questions; it works, but I
-        deliberately kept it out of the festival — latency and hallucination
-        risk were not acceptable in a crowd.</p>
+        a live mode where visitors ask free-form questions; I deliberately kept
+        it off at the festival because of latency and wrong-answer risk in a
+        crowd.</p>
+
+        <p class="ozet ikincil tr" lang="tr">Serginin internetteki karşılığını da
+        kurdum: Türkçe, İngilizce ve Arapça bir site; ziyaretçi kabinde QR'ı
+        okutup burada devam ediyor. Festival yoğunluğunda çökmemesi için Astro
+        ile sunucusuz ve veritabanısız kurdum. Arapçanın sağdan sola düzeni her
+        derlemede bir betikle kontrol ediliyor; tarihî bilgilerin hepsi TDV
+        İslâm Ansiklopedisi kaynaklı.</p>
+        <p class="ozet ikincil en" lang="en">I also built its online
+        counterpart: a Turkish, English and Arabic site that visitors reach by
+        scanning the QR code at the cabinet. It is static Astro output with no
+        server or database, so it holds up under festival traffic. The Arabic
+        right-to-left layout is checked by a script on every build, and every
+        historical fact comes from the TDV Encyclopaedia of Islam.</p>
 
         <ul class="yigin" lang="en">
-          <li>Python</li><li>FFmpeg</li><li>JavaScript</li><li>ElevenLabs</li><li>fal.ai</li>
-        </ul>
-        <p class="baglantilar">
-          <a href="https://github.com/MYusufTOSUN/nizamiyekiosk" lang="en" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </p>
-      </div>
-    </article>
-
-    <!-- 2 -->
-    <article class="is">
-      <div class="is-yan">
-        <span class="yil">2026</span>
-        <span class="baglam"><span class="tr" lang="tr">yayında</span><span class="en" lang="en">live</span></span>
-      </div>
-      <div>
-        <h3><span class="tr" lang="tr">Nizamiye'de Bir Gün — Dijital Sergi</span><span class="en" lang="en">A Day at the Nizamiye — Digital Exhibition</span></h3>
-
-        <p class="ozet tr" lang="tr">Serginin yanına kurduğum üç dilli dijital
-        sergi. Türkçe, İngilizce, Arapça. Ziyaretçi kabinde QR'ı okutup burada
-        devam ediyor.</p>
-        <p class="ozet en" lang="en">A trilingual digital exhibition I built
-        alongside the physical one. Turkish, English, Arabic. Visitors scan the
-        QR code at the cabinet and continue here.</p>
-
-        <p class="ozet ikincil tr" lang="tr">Astro ile statik üretim. Sunucu
-        yok, veritabanı yok — sayfa ziyaretçiye ulaştığında çoktan HTML.
-        Festival yoğunluğunda tercihim bu oldu.</p>
-        <p class="ozet ikincil en" lang="en">Static output with Astro. No
-        server, no database — the page is already HTML by the time it reaches
-        the visitor. That was my choice for festival-scale traffic.</p>
-
-        <p class="ozet ikincil tr" lang="tr">Arapça kısmındaki ters yazı dili
-        meselesi <code>dir="rtl"</code> yazmakla bitmiyor: yıllar ters yöne
-        akmalı, kaydıraç ters yöne sürüklenmeli, taşma davranışı değişiyor. Bu
-        sorunu çözmek için her derlemede Arapça sayfayı kontrol eden bir betik
-        yazdım.</p>
-        <p class="ozet ikincil en" lang="en">Right-to-left in Arabic does not
-        end with writing <code>dir="rtl"</code>: years have to run the other
-        way, sliders have to drag the other way, overflow behaves differently.
-        To solve it I wrote a script that checks the Arabic page on every
-        build.</p>
-
-        <p class="ozet ikincil tr" lang="tr">Her tarihî bilgi TDV İslâm
-        Ansiklopedisi kaynaklı.</p>
-        <p class="ozet ikincil en" lang="en">Every historical fact comes from
-        the TDV Encyclopaedia of Islam.</p>
-
-        <ul class="yigin" lang="en">
-          <li>Astro</li><li>TypeScript</li><li>i18n / RTL</li><li>Puppeteer</li>
+          <li>Python</li><li>FFmpeg</li><li>ElevenLabs</li><li>fal.ai</li><li>Astro</li><li>TypeScript</li><li>Puppeteer</li>
         </ul>
         <p class="baglantilar">
           <a href="https://nizamiyedebirgun.com" target="_blank" rel="noopener noreferrer"><span class="tr" lang="tr">Siteyi aç</span><span class="en" lang="en">Visit site</span></a>
-          <a href="https://github.com/MYusufTOSUN/nizamiyeweb" lang="en" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/MYusufTOSUN/nizamiyekiosk" lang="en" target="_blank" rel="noopener noreferrer">GitHub · kiosk</a>
+          <a href="https://github.com/MYusufTOSUN/nizamiyeweb" lang="en" target="_blank" rel="noopener noreferrer">GitHub · web</a>
         </p>
       </div>
     </article>
 
-    <!-- 3 -->
+    <!-- 4 -->
     <article class="is">
       <div class="is-yan">
         <span class="yil">2025</span>
@@ -216,7 +280,7 @@
       </div>
     </article>
 
-    <!-- 4 -->
+    <!-- 5 -->
     <article class="is">
       <div class="is-yan">
         <span class="yil">2025</span>
@@ -258,7 +322,7 @@
       </div>
     </article>
 
-    <!-- 5 -->
+    <!-- 6 -->
     <article class="is">
       <div class="is-yan">
         <span class="yil">2025</span>
@@ -294,7 +358,7 @@
       </div>
     </article>
 
-    <!-- 6 -->
+    <!-- 7 -->
     <article class="is">
       <div class="is-yan">
         <span class="yil">2026</span>
@@ -328,7 +392,7 @@
       </div>
     </article>
 
-    <!-- 7 -->
+    <!-- 8 -->
     <article class="is">
       <div class="is-yan">
         <span class="yil">2025</span>
